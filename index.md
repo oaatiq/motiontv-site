@@ -9,3 +9,4 @@ phones and tablets. It is on [Google Play](https://play.google.com/store/apps/de
 
 - [Privacy policy](privacy/)
 - [Demo playlist](demo-playlist.m3u): openly licensed films and public test streams, for trying MotionTV
+- [Demo radio list](demo-radio.m3u): five public internet radio stations, for trying MotionTV's Radio section

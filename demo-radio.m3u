@@ -1,0 +1,16 @@
+#EXTM3U
+# MotionTV demo radio list: a few internet radio stations that publish their stream addresses for any
+# player, for trying MotionTV's Radio section and for the Google Play and Amazon Appstore reviews
+# (play/README.md). MotionTV ships no stations: a listener adds a list like this one. Radio Paradise
+# is listener-supported and lists its streams for players; Radio Swiss Classic and Radio Swiss Jazz
+# are services of the Swiss public broadcaster SRG SSR.
+#EXTINF:-1 tvg-id="rp-main" tvg-country="US" tvg-genre="Eclectic" group-title="Radio Paradise" radio="true",Radio Paradise - Main Mix
+https://stream.radioparadise.com/mp3-128
+#EXTINF:-1 tvg-id="rp-mellow" tvg-country="US" tvg-genre="Mellow" group-title="Radio Paradise" radio="true",Radio Paradise - Mellow Mix
+https://stream.radioparadise.com/mellow-128
+#EXTINF:-1 tvg-id="rp-rock" tvg-country="US" tvg-genre="Rock" group-title="Radio Paradise" radio="true",Radio Paradise - Rock Mix
+https://stream.radioparadise.com/rock-128
+#EXTINF:-1 tvg-id="rsc" tvg-country="CH" tvg-genre="Classical" group-title="Radio Swiss" radio="true",Radio Swiss Classic
+https://stream.srg-ssr.ch/m/rsc_de/mp3_128
+#EXTINF:-1 tvg-id="rsj" tvg-country="CH" tvg-genre="Jazz" group-title="Radio Swiss" radio="true",Radio Swiss Jazz
+https://stream.srg-ssr.ch/m/rsj/mp3_128
