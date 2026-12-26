@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # MotionTV privacy policy
 
-_Effective 20 December 2026._
+_Effective 26 December 2026._
 
 MotionTV is an app for watching TV channels from a playlist you add yourself, on Android TVs, TV
 boxes, phones and tablets. It is made by **Oussama AATIQ** ("we"). This policy says what
@@ -61,6 +61,13 @@ MotionTV connects only to the addresses you give it, and only to do what you ask
   that only the QR code holds. The link, or the server address, user name and password, that you
   send from your phone go straight to that TV, phone or tablet over your home network. It closes when you leave that
   screen, or after 15 minutes.
+- **Sending a playlist from MotionTV on your phone to MotionTV on your TV.** If you choose "Send
+  Playlist" on the phone and "Receive Playlist" on the TV, the playlist you pick (its name, its link or
+  your provider's server address, user name and password, and its programme guide's address) goes
+  straight from the phone to that TV over your home network, after you have confirmed it on the phone.
+  The two also show each other's name (such as "Galaxy S26"). It is encrypted on the phone so that only
+  that TV can read it. The TV asks before it adds the playlist, and answers on your home network only
+  while its code is on the screen. Nothing of it passes through us or a server on the internet.
 
 MotionTV does not sell, share or transfer any information to us or to anyone else, and it has no
 advertising or analytics libraries.
@@ -75,6 +82,9 @@ advertising or analytics libraries.
 - **Foreground service (media playback)**: on a phone or tablet, only if you turn on "Keep playing
   with the screen off", so that a channel's sound continues while the screen is off.
 - **Wake lock**: to keep the device awake while a channel plays.
+- **Camera** (on a phone or tablet, only if you allow it): to read the code on your TV's screen when you
+  choose "Send Playlist". What the camera sees is looked at on your phone, to find the code, and is
+  neither saved nor sent. MotionTV on a TV does not use a camera.
 
 ## Children
 
